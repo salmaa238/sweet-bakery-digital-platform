@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-gold-50: #fbf7ee;
+  --color-gold-100: #f4ebd3;
+  --color-gold-200: #e8d3a1;
+  --color-gold-300: #dbb76f;
+  --color-gold-400: #cf9b44;
+  --color-gold-500: #c17e22;
+  --color-gold-600: #a76419;
+  --color-gold-700: #8a4d16;
+  --color-gold-800: #713e17;
+  --color-gold-900: #5d3417;
+}
+
+body {
+  background-color: #fafaf9;
+  color: #1c1917;
+  font-family: var(--font-sans);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+

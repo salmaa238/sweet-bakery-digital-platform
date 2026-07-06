@@ -1,0 +1,6 @@
+{
+  "name": "Sweet Bakery Digital Platform",
+  "description": "A full-stack, bi-lingual (Arabic/English) digital platform for Cairo's Sweet Bakery. Features online ordering, custom cake designs, table reservations, delivery tracking, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
